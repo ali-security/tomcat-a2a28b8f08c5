@@ -177,7 +177,7 @@ public final class TesterSupport {
         return tmf.getTrustManagers();
     }
 
-    protected static void configureClientSsl() {
+    public static void configureClientSsl() {
         try {
             SSLContext sc = SSLContext.getInstance("TLSv1.2");
             sc.init(TesterSupport.getUser1KeyManagers(),
